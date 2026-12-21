@@ -30,3 +30,8 @@ Users sign in through a SQLite-backed authentication portal, upload their PDF or
 - **Domain:** Career Automation, NLP, and Web Workflows
 
 This project is complete locally and ready for Streamlit Community Cloud deployment.
+
+## Live App
+
+- Live Demo: https://anand0295.github.io/jobhunt/
+- Streamlit App: https://jobhunt-24mbkhntm2fuw8cubzdqss.streamlit.app/
